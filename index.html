@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primeira Página</title>
+</head>
+<body>
+    <header>
+        <h1>A Grande Página Web</h1>
+        <hr>
+    </header>
+
+    <main>
+        <nav>
+            <h2 id="sumario">Sumário</h2>
+            
+            <ul>
+                <li><a href="#capitulo1">O surgimento da Internet</a></li>
+                <li><a href="#capitulo2">Como funciona o HTML</a></li>
+                <li><a href="#capitulo3">Sobre as tags</a></li>
+                <li><a href="#capitulo4">Referências</a></li>
+            </ul>
+        </nav>
+
+        <hr>
+
+        <h2 id="capitulo1">O surgimento da Internet</h2>
+
+        <p>
+            A <em>internet</em> surgiu na década de 1960, inicialmente como um projeto militar nos Estados Unidos durante a Guerra Fria. 
+            Foi criada pela Agência de Projetos de Pesquisa Avançada de Defesa (DARPA) com o objetivo de desenvolver uma rede de 
+            comunicação resistente a ataques nucleares, chamada Arpanet, que interligava centros de pesquisa, instalações militares 
+            e universidades.
+        </p>
+
+        <p>
+            A primeira conexão da <em>Arpanet</em> foi estabelecida em 29 de outubro de 1969 entre a Universidade da Califórnia em Los Angeles 
+            (UCLA) e o Instituto de Pesquisa de Stanford, marcando o começo da troca de informações por meio dessa rede. Durante as 
+            décadas de 1970 e 1980, a internet evoluiu com o desenvolvimento dos protocolos TCP/IP, que permitiram a interconexão de 
+            diferentes redes de computadores, formando a base do que hoje chamamos de internet.
+        </p>
+
+        <p>
+            Na década de 1990, o britânico Tim Berners-Lee criou a <em>World Wide Web (WWW)</em>, que popularizou o uso da internet ao facilitar
+            o acesso a informações por meio de navegadores. A partir disso, a internet expande globalmente, deixando de ser uma rede 
+            restrita a setores militares e acadêmicos para se tornar uma ferramenta de comunicação, trabalho, educação e lazer utilizada 
+            mundialmente.
+        </p>
+
+        <a href="#sumario">Voltar para o sumário</a>
+
+        <hr>
+
+        <h2 id="capitulo2">Como funciona o HTML</h2>
+
+        <p>
+            O <strong>HTML</strong> (Linguagem de Marcação de Hipertexto) funciona estruturando o conteúdo de uma página web utilizando uma 
+            série de elementos chamados tags, que indicam ao navegador como exibir o texto, imagens, links, vídeos, entre outros. Cada 
+            elemento HTML tem uma tag de abertura e uma tag de fechamento que delimitam o conteúdo que pertence a essa marcação.
+        </p>
+
+        <p>
+            Cada tag pode conter atributos, que são parâmetros com valores para configurar seu comportamento ou aparência, como o atributo 
+            class para identificar elementos para estilização CSS.
+        </p>
+
+        <p>
+            Em resumo, <strong>o HTML cria o esqueleto da página web</strong>, definindo quais elementos existem e sua organização, permitindo 
+            que o navegador interprete e exiba essa estrutura visualmente para o usuário.
+        </p>
+
+        <a href="#capitulo1">Voltar para o topico anterior</a>
+
+        <hr>
+
+        <h2 id="capitulo3">Sobre as tags</h2>
+            <h3 id="tags-estruturais">Tags estruturais básicas</h3>
+
+            <ul>
+                <li><b>!DOCTYPE html</b>: Declara o tipo do documento como HTML5.</li>
+                <li><b>html</b>: Raiz do documento HTML, envolvendo todo o conteúdo.</li>
+                <li><b>head</b>: Contém metadados, como título e links para estilos e scripts.</li>
+                <li><b>title</b>: Define o título da página que aparece na aba do navegador.</li>
+                <li><b>body</b>: Contém todo o conteúdo visível da página.</li>
+            </ul>
+
+            <h3 id="tags-de-cabecalhos-e-texto">Tags de cabeçalhos e texto</h3>
+
+            <ul>
+                <li><b>h1 a h6</b>: Definem títulos e subtítulos com diferentes níveis de hierarquia.</li>
+                <li><b>p</b>: Define um parágrafo de texto.</li>
+                <li><b>b</b>: Deixa o texto em negrito, sem enfatizar semanticamente.</li>
+                <li><b>strong</b>: Dá ênfase forte, geralmente representado em negrito.</li>
+                <li><b>i</b>: Deixa o texto em itálico, sem enfatizar semanticamente.</li>
+                <li><b>em</b>: Dá ênfase ao texto, geralmente em itálico.</li>
+                <li><b>u</b>: Sublinha o texto.</li>
+            </ul>
+
+            <h3 id="tags-para-listas">Tags para listas</h3>
+
+            <ul>
+                <li><b>ul</b>: Lista não ordenada (com marcadores).</li>
+                <li><b>ol</b>: Lista ordenada (numerada).</li>
+                <li><b>li</b>: Item de lista, usado dentro de <i>ul</i> ou <i>ol</i>.</li>
+                <li><b>dl</b>: Lista de descrição.</li>
+                <li><b>dt</b>: Termo na lista de descrição.</li>
+                <li><b>dd</b>: Descrição do termo na lista de descrição.</li>
+            </ul>
+
+            <h3 id="tags-para-links-e-imagens">Tags para links e imagens</h3>
+
+            <ul>
+                <li><b>a</b>: Define um hiperlink.</li>
+                <li><b>img</b>: Insere uma imagem (auto-fechamento, não possui tag de fechamento).</li>
+            </ul>
+
+            <h3 id="tags-para-midia-e-multimidia">Tags para mídia e multimídia</h3>
+
+            <ul>
+                <li><b>video</b>: Incorpora vídeo.</li>
+                <li><b>audio</b>: Incorpora áudio.</li>
+                <li><b>source</b>: Indica a fonte de mídia para <i>video</i> e <i>audio</i>.</li>
+                <li><b>track</b>: Legendas para vídeos.</li>
+                <li><b>embed</b>: Incorpora recursos externos, como PDFs.</li>
+            </ul>
+
+            <h3 id="tags-para-estruturação-e-estilização">Tags para estruturação e estilização</h3>
+
+            <ul>
+                <li><b>div</b>: Define uma divisão ou seção genérica na página.</li>
+                <li><b>span</b>: Define um container inline genérico para estilização.</li>
+            </ul>
+            
+            <a href="#capitulo2">Voltar para o tópico anterior</a>
+        <hr>
+    </main>
+
+    <footer>
+        <h2 id="capitulo4">Referências</h2>
+        <hr>
+
+        <a href="https://brasilescola.uol.com.br/informatica/internet.htm" target="_blank">História da internet: origem, evolução, no Brasil - Brasil Escola <b>||</b> </a>
+        <a href="https://pt.wikipedia.org/wiki/História_da_Internet" target="_blank">História da Internet – Wikipédia, a enciclopédia livre <b>||</b> </a>
+        <a href="https://www.todamateria.com.br/historia-da-internet" target="_blank">História da Internet: quem criou e quando surgiu - Toda Matéria <b>||</b> </a>
+        <a href="https://www.devmedia.com.br/html-basico-codigos-html/16596" target="_blank">HTML básico: Códigos HTML para Iniciantes - DevMedia <b>||</b> </a>
+        <a href="http://www.nce.ufrj.br/ginape/cursohtml/conteudo/introducao/estrutura.htm" target="_blank">Estrutura do documento HTML - NCE/UFRJ <b>||</b> </a>
+        <a href="https://www.macoratti.net/Cursos/html5/html5_7.htm" target="_blank">HTML5 - Comandos Básicos - Macoratti .net <b>||</b> </a>
+        <a href="https://www.w3schools.com/tags/ref_byfunc.asp" target="_blank">HTML Element Reference - By Category - W3Schools <b>||</b> </a>
+        <a href="https://www.geeksforgeeks.org/html/html-tags-a-to-z-list" target="_blank">HTML Tags - A to Z List - GeeksforGeeks <b>||</b> </a>
+        <a href="https://pwskills.com/blog/list-of-all-html-tags" target="_blank">List Of All HTML Tags You'll Find As A Web Developer!</a>
+    </footer>
+</body>
+</html>
